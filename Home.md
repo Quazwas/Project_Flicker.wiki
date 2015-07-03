@@ -1,7 +1,9 @@
 # Welcome to the Project_Flicker wiki!
 ## Inventory
 - Stuff
+
 ## Weapons
 - Stuff
-## AI
+
+##AI
 - Stuff
